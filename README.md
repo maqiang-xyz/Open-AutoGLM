@@ -320,6 +320,26 @@ python main.py --list-apps
 python main.py --device-type hdc --list-apps
 ```
 
+### Web 界面
+
+除了命令行，本项目还提供了一个简单的 Web 界面，方便用户通过浏览器与手机进行交互。
+
+**启动 Web 服务:**
+
+```bash
+python web_server.py
+```
+
+服务启动后，在浏览器中打开 `http://localhost:8000` 即可访问。
+
+Web 界面提供了以下功能：
+- **任务输入框**: 输入你的自然语言指令。
+- **聊天窗口**: 显示任务执行过程中的思考、动作和结果。
+- **屏幕截图**: 实时显示手机当前屏幕。
+- **状态显示**: 显示连接状态和 Agent 状态。
+
+![Web UI Screenshot](resources/web_ui_screenshot.png)  <!-- 你可能需要添加一张截图 -->
+
 ### Python API
 
 ```python
